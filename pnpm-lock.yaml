@@ -11,6 +11,9 @@ importers:
       '@base-ui/react':
         specifier: ^1.1.0
         version: 1.1.0(@types/react@19.2.10)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@cesdk/cesdk-js':
+        specifier: ^1.67.0
+        version: 1.67.0(react@19.2.3)
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -229,6 +232,31 @@ packages:
       react-dom: ^17 || ^18 || ^19
     peerDependenciesMeta:
       '@types/react':
+        optional: true
+
+  '@cesdk/cesdk-js@1.67.0':
+    resolution: {integrity: sha512-3AF80t50e1Px9SiO60GMRVR4ZezS7mkouHcz8BxQtkUIraYiaGo4EG4ce9lMBNi+ACkHaxmL+/73cj/TS0+pUQ==}
+    peerDependencies:
+      '@angular/common': '>=14.0.0'
+      '@angular/core': '>=14.0.0'
+      react: '>16'
+      vue: ^3.0.0
+    peerDependenciesMeta:
+      '@angular/common':
+        optional: true
+      '@angular/core':
+        optional: true
+      react:
+        optional: true
+      vue:
+        optional: true
+
+  '@cesdk/engine@1.67.0':
+    resolution: {integrity: sha512-2lP+qcC8DyFqW6CeriixL8MKrkuu08GeQe+/Dm17kBfX7S4STwS4JgmS/kuvBfcgXwsxHvirAQXWbm3Cb4QuqA==}
+    peerDependencies:
+      react: '>16'
+    peerDependenciesMeta:
+      react:
         optional: true
 
   '@dotenvx/dotenvx@1.52.0':
@@ -3951,6 +3979,16 @@ snapshots:
       use-sync-external-store: 1.6.0(react@19.2.3)
     optionalDependencies:
       '@types/react': 19.2.10
+
+  '@cesdk/cesdk-js@1.67.0(react@19.2.3)':
+    dependencies:
+      '@cesdk/engine': 1.67.0(react@19.2.3)
+    optionalDependencies:
+      react: 19.2.3
+
+  '@cesdk/engine@1.67.0(react@19.2.3)':
+    optionalDependencies:
+      react: 19.2.3
 
   '@dotenvx/dotenvx@1.52.0':
     dependencies:
